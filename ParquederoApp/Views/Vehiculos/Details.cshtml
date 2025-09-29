@@ -1,0 +1,22 @@
+﻿@model ParqueaderoApp.Models.Vehiculo
+
+@{
+    ViewData["Title"] = "Detalles del Vehículo";
+}
+
+<h2>Detalles del Vehículo</h2>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">Placa</dt>
+        <dd class="col-sm-10">@Model.Placa</dd>
+
+        <dt class="col-sm-2">Tipo</dt>
+        <dd class="col-sm-10">@Model.Tipo</dd>
+    </dl>
+</div>
+
+<div class="mt-3">
+    <a asp-action="Edit" asp-route-id="@Model.Placa" class="btn btn-primary">Editar</a>
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</div>

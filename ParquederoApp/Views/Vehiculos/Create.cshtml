@@ -1,0 +1,24 @@
+﻿@model ParqueaderoApp.Models.Vehiculo
+
+@{
+    ViewData["Title"] = "Registrar Vehículo";
+}
+
+<h2>Registrar Vehículo</h2>
+
+<form asp-action="Create">
+    <div class="form-group">
+        <label asp-for="Placa" class="control-label"></label>
+        <input asp-for="Placa" class="form-control" />
+        <span asp-validation-for="Placa" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Tipo" class="control-label"></label>
+        <select asp-for="Tipo" class="form-control" asp-items="Html.GetEnumSelectList<ParqueaderoApp.Models.TipoVehiculo>()"></select>
+        <span asp-validation-for="Tipo" class="text-danger"></span>
+    </div>
+    <div class="form-group mt-3">
+        <input type="submit" value="Registrar" class="btn btn-success" />
+        <a asp-action="Index" class="btn btn-secondary">Volver</a>
+    </div>
+</form>

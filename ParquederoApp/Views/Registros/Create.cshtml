@@ -1,0 +1,32 @@
+﻿@model ParqueaderoApp.Models.Registro
+
+@{
+    ViewData["Title"] = "Registrar Entrada";
+}
+
+<h2>Registrar Entrada</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label for="vehiculoId">Seleccione Vehículo</label>
+        <select id="Placa" name="Placa" class="form-control">
+            <option value="">-- Seleccione una placa --</option>
+            @foreach (var v in ViewBag.Vehiculos)
+            {
+                <option value="@v.Placa">@v.Placa - @v.Tipo</option>
+            }
+        </select>
+
+    </div>
+
+    <div class="form-group mt-3">
+        <input type="submit" value="Registrar Entrada" class="btn btn-primary" />
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </div>
+</form>
+
+
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

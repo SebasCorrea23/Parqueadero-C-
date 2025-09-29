@@ -1,0 +1,72 @@
+﻿@{
+    ViewData["Title"] = "Ingresos del Parqueadero";
+}
+
+<h2 class="mb-4">Ingresos Totales</h2>
+
+<div class="card p-3 shadow">
+    <h4>💰 Total Recaudado: <span class="text-success">@ViewBag.TotalRecaudado.ToString("C")</span></h4>
+    <h4>🚗 Vehículos Atendidos: <span class="text-primary">@ViewBag.CantidadVehiculos</span></h4>
+    <h4>⏱️ Horas Cobradas: <span class="text-warning">@ViewBag.TotalHoras</span></h4>
+</div>
+
+<hr />
+
+<h3 class="mt-4">Distribución de Vehículos Atendidos</h3>
+<canvas id="vehiculosChart" class="chart-small"></canvas>
+
+<style>
+    .chart-small {
+        max-width: 300px;
+        max-height: 300px;
+        margin: auto; /* Centrar */
+    }
+</style>
+
+<div class="mt-4">
+    <a asp-action="Index" class="btn btn-secondary">Volver al Inicio</a>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        // Datos pasados desde el servidor
+        var totalCarros = @ViewBag.TotalCarros;
+        var totalMotos = @ViewBag.TotalMotos;
+
+        // Configuración del gráfico
+        const ctx = document.getElementById('vehiculosChart').getContext('2d');
+        const vehiculosChart = new Chart(ctx, {
+            type: 'pie',
+            data: {
+                labels: ['Carros', 'Motos'],
+                datasets: [{
+                    label: 'Vehículos Atendidos',
+                    data: [totalCarros, totalMotos],
+                    backgroundColor: [
+                        'rgba(54, 162, 235, 0.7)', // Azul
+                        'rgba(255, 206, 86, 0.7)'   // Amarillo
+                    ],
+                    borderColor: [
+                        'rgba(54, 162, 235, 1)',
+                        'rgba(255, 206, 86, 1)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                    },
+                    title: {
+                        display: true,
+                        text: 'Vehículos que ya salieron'
+                    }
+                }
+            }
+        });
+    </script>
+}
+

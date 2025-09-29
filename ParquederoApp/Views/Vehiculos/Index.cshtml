@@ -1,0 +1,49 @@
+﻿@model IEnumerable<ParqueaderoApp.Models.Vehiculo>
+
+@{
+    ViewData["Title"] = "Vehículos";
+}
+
+<h2 class="mb-4 text-center">Vehículos Registrados</h2>
+
+<!-- Buscador por placa -->
+<form method="get" asp-action="Index" class="mb-3 d-flex justify-content-center">
+    <input type="text" name="searchString" class="form-control w-25 me-2" placeholder="Buscar por placa..." />
+    <button type="submit" class="btn btn-primary">Buscar</button>
+    <a asp-action="Index" class="btn btn-secondary ms-2">Limpiar</a>
+</form>
+
+<div class="mb-3 text-center">
+    <a asp-action="Create" class="btn btn-success me-2">Crear Vehículo</a>
+    <a asp-controller="Home" asp-action="Index" class="btn btn-dark">
+        ← Volver al Inicio
+    </a>
+</div>
+
+<table class="table table-dark table-striped text-center">
+    <thead>
+        <tr>
+            <th>Placa</th>
+            <th>Tipo</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Placa</td>
+                <td>@item.Tipo</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Placa" class="btn btn-info btn-sm">Detalles</a>
+                    <a asp-action="Edit" asp-route-id="@item.Placa" class="btn btn-warning btn-sm">Editar</a>
+                    <a asp-action="Delete" asp-route-id="@item.Placa" class="btn btn-danger btn-sm">Eliminar</a>
+
+                    <!-- Botón para registrar entrada directamente -->
+                    <a asp-controller="Registros" asp-action="Create" asp-route-vehiculoId="@item.Placa"
+                       class="btn btn-success btn-sm">Registrar Entrada</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

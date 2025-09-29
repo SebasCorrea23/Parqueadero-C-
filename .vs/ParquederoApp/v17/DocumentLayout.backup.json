@@ -1,0 +1,473 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\views\\registros\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\views\\registros\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\controllers\\registroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\controllers\\registroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\views\\vehiculos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\views\\vehiculos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\controllers\\vehiculoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\controllers\\vehiculoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\views\\home\\ingresos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\views\\home\\ingresos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\views\\registros\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\views\\registros\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\models\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\models\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\views\\registros\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\views\\registros\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\views\\vehiculos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\views\\vehiculos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\views\\vehiculos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\views\\vehiculos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\views\\vehiculos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\views\\vehiculos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\views\\vehiculos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\views\\vehiculos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\migrations\\20250929020106_addhoraentradaenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\migrations\\20250929020106_addhoraentradaenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\migrations\\20250929014701_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\migrations\\20250929014701_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\migrations\\20250929041649_ajustevehiculosregistros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\migrations\\20250929041649_ajustevehiculosregistros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|c:\\users\\acer\\onedrive\\documentos\\c#\\parking\\parquederoapp\\parquederoapp\\migrations\\20250929025854_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF02401B-22A8-4874-9697-318849CE9A74}|ParquederoApp\\ParquederoApp.csproj|solutionrelative:parquederoapp\\migrations\\20250929025854_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Program.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Program.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Program.cs",
+              "RelativeToolTip": "ParquederoApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T01:32:31.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\appsettings.json",
+              "RelativeDocumentMoniker": "ParquederoApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\appsettings.json",
+              "RelativeToolTip": "ParquederoApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-29T01:31:48.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Vehiculos\\Index.cshtml",
+              "RelativeDocumentMoniker": "ParquederoApp\\Views\\Vehiculos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Vehiculos\\Index.cshtml",
+              "RelativeToolTip": "ParquederoApp\\Views\\Vehiculos\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T02:04:43.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ParquederoApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ParquederoApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T04:43:44.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ParquederoApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ParquederoApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T02:45:23.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Registros\\Index.cshtml",
+              "RelativeDocumentMoniker": "ParquederoApp\\Views\\Registros\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Registros\\Index.cshtml",
+              "RelativeToolTip": "ParquederoApp\\Views\\Registros\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T04:04:00.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegistrosController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Controllers\\RegistrosController.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Controllers\\RegistrosController.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Controllers\\RegistrosController.cs",
+              "RelativeToolTip": "ParquederoApp\\Controllers\\RegistrosController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAcwIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T03:55:55.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ParquederoApp\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ParquederoApp\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-29T05:19:45.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VehiculosController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Controllers\\VehiculosController.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Controllers\\VehiculosController.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Controllers\\VehiculosController.cs",
+              "RelativeToolTip": "ParquederoApp\\Controllers\\VehiculosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T01:37:13.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Ingresos.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Home\\Ingresos.cshtml",
+              "RelativeDocumentMoniker": "ParquederoApp\\Views\\Home\\Ingresos.cshtml",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Home\\Ingresos.cshtml",
+              "RelativeToolTip": "ParquederoApp\\Views\\Home\\Ingresos.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T05:00:32.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ParquederoApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAQwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T02:31:37.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ParquederoApp\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ParquederoApp\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T01:35:29.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Registros\\Create.cshtml",
+              "RelativeDocumentMoniker": "ParquederoApp\\Views\\Registros\\Create.cshtml",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Registros\\Create.cshtml",
+              "RelativeToolTip": "ParquederoApp\\Views\\Registros\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T04:04:31.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ParquederoApp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T01:34:06.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Registros\\Details.cshtml",
+              "RelativeDocumentMoniker": "ParquederoApp\\Views\\Registros\\Details.cshtml",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Registros\\Details.cshtml",
+              "RelativeToolTip": "ParquederoApp\\Views\\Registros\\Details.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T04:05:02.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ParquederoApp\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ParquederoApp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-29T04:30:21.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20250929041649_AjusteVehiculosRegistros.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Migrations\\20250929041649_AjusteVehiculosRegistros.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Migrations\\20250929041649_AjusteVehiculosRegistros.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Migrations\\20250929041649_AjusteVehiculosRegistros.cs",
+              "RelativeToolTip": "ParquederoApp\\Migrations\\20250929041649_AjusteVehiculosRegistros.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T04:16:49.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Models\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Models\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Models\\Vehiculo.cs",
+              "RelativeToolTip": "ParquederoApp\\Models\\Vehiculo.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T01:29:39.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Registro.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Models\\Registro.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Models\\Registro.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Models\\Registro.cs",
+              "RelativeToolTip": "ParquederoApp\\Models\\Registro.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T03:41:24.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Vehiculos\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ParquederoApp\\Views\\Vehiculos\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Vehiculos\\Delete.cshtml",
+              "RelativeToolTip": "ParquederoApp\\Views\\Vehiculos\\Delete.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T03:53:50.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Data\\ApplicationDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "ParquederoApp\\Data\\ApplicationDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T02:29:55.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Vehiculos\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ParquederoApp\\Views\\Vehiculos\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Vehiculos\\Edit.cshtml",
+              "RelativeToolTip": "ParquederoApp\\Views\\Vehiculos\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T02:07:33.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ParquederoApp\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T01:30:48.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Vehiculos\\Details.cshtml",
+              "RelativeDocumentMoniker": "ParquederoApp\\Views\\Vehiculos\\Details.cshtml",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Vehiculos\\Details.cshtml",
+              "RelativeToolTip": "ParquederoApp\\Views\\Vehiculos\\Details.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T02:07:08.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20250929025854_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Migrations\\20250929025854_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Migrations\\20250929025854_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Migrations\\20250929025854_InitialCreate.cs",
+              "RelativeToolTip": "ParquederoApp\\Migrations\\20250929025854_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T02:58:54.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20250929020106_AddHoraEntradaEnum.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Migrations\\20250929020106_AddHoraEntradaEnum.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Migrations\\20250929020106_AddHoraEntradaEnum.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Migrations\\20250929020106_AddHoraEntradaEnum.cs",
+              "RelativeToolTip": "ParquederoApp\\Migrations\\20250929020106_AddHoraEntradaEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T02:01:07.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Vehiculos\\Create.cshtml",
+              "RelativeDocumentMoniker": "ParquederoApp\\Views\\Vehiculos\\Create.cshtml",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Views\\Vehiculos\\Create.cshtml",
+              "RelativeToolTip": "ParquederoApp\\Views\\Vehiculos\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwBYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T02:05:11.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20250929014701_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Migrations\\20250929014701_Initial.cs",
+              "RelativeDocumentMoniker": "ParquederoApp\\Migrations\\20250929014701_Initial.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Documentos\\C#\\Parking\\ParquederoApp\\ParquederoApp\\Migrations\\20250929014701_Initial.cs",
+              "RelativeToolTip": "ParquederoApp\\Migrations\\20250929014701_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T01:47:01.716Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

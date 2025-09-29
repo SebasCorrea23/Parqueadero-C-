@@ -1,0 +1,51 @@
+﻿@{
+    ViewData["Title"] = "Panel Principal";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4 text-center">Panel Principal - Parqueadero</h2>
+
+    <div class="row text-center">
+        <!-- Tarjeta para Motos -->
+        <div class="col-md-6 mb-3">
+            <div class="card bg-info text-white">
+                <div class="card-body">
+                    <h4>Motos</h4>
+                    <p>
+                        Espacios disponibles:
+                        <strong>@ViewBag.MotosDisponibles / @ViewBag.Limite</strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta para Carros -->
+        <div class="col-md-6 mb-3">
+            <div class="card bg-success text-white">
+                <div class="card-body">
+                    <h4>Carros</h4>
+                    <p>
+                        Espacios disponibles:
+                        <strong>@ViewBag.CarrosDisponibles / @ViewBag.Limite</strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botones principales -->
+    <div class="mt-5 text-center">
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a asp-controller="Vehiculos" asp-action="Index" class="btn btn-primary btn-home">
+                Gestionar Vehículos
+            </a>
+            <a asp-controller="Registros" asp-action="Index" class="btn btn-secondary btn-home">
+                Registrar Entrada / Salida
+            </a>
+            <a asp-action="Ingresos" class="btn btn-success btn-home">
+                Ver Ingresos
+            </a>
+        </div>
+    </div>
+</div>
+

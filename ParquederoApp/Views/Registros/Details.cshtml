@@ -1,0 +1,55 @@
+﻿@model ParqueaderoApp.Models.Registro
+
+@{
+    ViewData["Title"] = "Detalles del Registro";
+}
+
+<h2>Detalles del Registro</h2>
+
+<div class="card mt-3 p-3">
+    <dl class="row">
+        <dt class="col-sm-3">Placa</dt>
+        <dd class="col-sm-9">@Model.Placa</dd>
+
+        <dt class="col-sm-3">Tipo de Vehículo</dt>
+        <dd class="col-sm-9">@Model.Vehiculo?.Tipo</dd>
+
+        <dt class="col-sm-3">Hora de Entrada</dt>
+        <dd class="col-sm-9">@Model.HoraEntrada</dd>
+
+        <dt class="col-sm-3">Hora de Salida</dt>
+        <dd class="col-sm-9">
+            @if (Model.HoraSalida != null)
+            {
+                @Model.HoraSalida
+            }
+            else
+            {
+                <span class="text-warning">Aún en parqueadero</span>
+            }
+        </dd>
+
+        <dt class="col-sm-3">Tarifa (por hora)</dt>
+        <dd class="col-sm-9">$@Model.Tarifa</dd>
+
+        <dt class="col-sm-3">Total a Pagar</dt>
+        <dd class="col-sm-9">
+            @if (Model.TotalPagar != null)
+            {
+                <span class="fw-bold text-success">$@Model.TotalPagar</span>
+            }
+            else
+            {
+                <span class="text-muted">Pendiente</span>
+            }
+        </dd>
+    </dl>
+</div>
+
+<div class="mt-3">
+    @if (Model.HoraSalida == null)
+    {
+        <a asp-action="RegistrarSalida" asp-route-id="@Model.Id" class="btn btn-danger">Registrar Salida</a>
+    }
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</div>
